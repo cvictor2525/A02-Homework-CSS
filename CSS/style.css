@@ -1,0 +1,44 @@
+h1{
+    color: rgb(30, 0, 255);
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+}
+p{ 
+    text-indent: 35px;
+}
+.coneect-style{
+    color: rgb(255, 0, 0);
+    border-bottom: 1px solid rgb(255, 0, 0)
+}
+.coneect-style:hover{
+    color: rgb(0, 0, 255);
+    border-bottom: 1px solid rgb(0, 0, 255)
+}
+h2{
+    font-size: 20px;
+    border-bottom: 8px solid rgb(255, 0, 0);
+    border-left: 8px solid rgb(255, 0, 0)
+}
+h3{
+    font-size: 20px;
+    border-bottom: 8px solid rgb(255, 0, 0);
+    border-left: 8px solid rgb(255, 0, 0)
+}
+h4{
+    font-size: 20px;
+    border-bottom: 8px solid rgb(255, 0, 0);
+    border-left: 8px solid rgb(255, 0, 0)
+}
+li{
+    line-height: 30px;
+}
+.lorem{
+    text-decoration:line-through;
+}
+img{
+    width: 300px;
+    border: 10px solid rgb(111, 111, 111);
+}
+.img-hover:hover{
+    border: 10px solid rgb(255, 142, 217);
+}
